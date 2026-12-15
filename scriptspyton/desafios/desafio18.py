@@ -1,0 +1,5 @@
+frase = str(input('Digite uma frase: ')).strip().upper()
+va = frase.count('A')
+print('Ao total existem {} letras A'.format(va))
+print('Aparece pela primeira vez na posição {}'.format(frase.find('A') + 1))
+print('Apareceu pela ultima vez na posição {}'.format(frase.rfind('A') + 1))
